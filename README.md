@@ -1,4 +1,4 @@
-Note: This project was eventually archived because it is no longer being worked on. I learned a lot from this project, but it ultimately led to severe burnout and an unhealthy mindset around building projects.
+Note: This project was eventually archived because it was no longer being worked on. I learned a lot from this project, but it ultimately led to severe burnout and an unhealthy mindset around building projects.
 
 # Telescope Project
 
