@@ -1,3 +1,5 @@
+Note: This project was eventually archived because it is no longer being worked on. I learned a lot from this project, but it ultimately led to severe burnout and an unhealthy mindset around building projects.
+
 # Telescope Project
 
 This is a passion project of mine that is still being developed, and probably will be for quite some time given how well it has turned out.
